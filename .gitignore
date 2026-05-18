@@ -1,0 +1,18 @@
+# Node
+node_modules/
+.next/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
