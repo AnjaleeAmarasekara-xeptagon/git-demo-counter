@@ -32,7 +32,7 @@ export default function Home() {
   return (
     <main className="container">
       <div className="card">
-        <h1>Git Demo Counter</h1>
+        <h1>Git Demo</h1>
 
         <p className="subtitle">
           A simple app for practicing Git commands and workflows.
